@@ -93,16 +93,19 @@ static const PrefixEntry kOverlayDirs[] = {
 };
 
 static const PrefixEntry kRomArtifactPrefixes[] = {
+    PE("org.calyxos."),
     PE("org.lineageos."),
-    PE("org.libremobileos."),
-    PE("com.crdroid."),
-    PE("lineage-sdk"),
-    PE("lineagesettings"),
-    PE("co.aospa."),
-    PE("com.android.axion."),
     PE("org.lunaris."),
     PE("org.omnirom."),
     PE("org.protonaosp."),
+    PE("co.aospa."),
+    PE("com.android.axion."),
+    PE("com.axion."),
+    PE("com.crdroid."),
+    PE("com.libremobileos."),
+    PE("io.chaldeaprjkt."),
+    PE("lineage-sdk"),
+    PE("lineagesettings"),
     { nullptr, 0 }
 };
 
